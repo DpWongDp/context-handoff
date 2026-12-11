@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+*.zip
+.venv/
+venv/
+# 本地运行状态与私人备份不参与分发。
+state/
+handoffs/
+context-handoff-backups/
+settings.json
+installed.json
